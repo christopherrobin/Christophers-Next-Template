@@ -100,17 +100,16 @@
   },
   "resolutions": {
     "@babel/core": "^7.29.6",
-    "brace-expansion": "^5.0.7",
+    "**/@jest/reporters/glob": "^14.0.6",
     "deepmerge-ts": "^8.0.2",
     "diff": "^4.0.4",
     "effect": "^3.22.1",
     "fast-uri": "^3.1.8",
-    "flatted": "^3.4.2",
+    "**/jest-config/glob": "^14.0.6",
+    "**/jest-runtime/glob": "^14.0.6",
     "js-yaml": "^4.3.2",
-    "picomatch": "^4.0.4",
     "postcss": "^8.5.23",
     "preact": "^10.26.10",
-    "ws": "^8.21.3",
-    "yaml": "^2.8.3"
+    "ws": "^8.21.3"
   }
 }

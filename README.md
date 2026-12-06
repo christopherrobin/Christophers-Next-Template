@@ -51,7 +51,8 @@ Clone and set up the project in minutes:
 
 ### Prerequisites
 
-- Node.js 24+ (a `.nvmrc` is provided — run `nvm use`)
+- Node.js 26 (a `.nvmrc` is provided — run `nvm use`)
+- Yarn 1.x (`npm i -g yarn@1` — Node 26 no longer bundles Corepack)
 - PostgreSQL database
 
 ### Installation

@@ -1,5 +1,7 @@
 # Christophers-Next-Template
 
+@AGENTS.md
+
 A public Next.js 16 starter template with TypeScript, Tailwind CSS 4, Prisma + PostgreSQL, NextAuth.js (credentials), and Zod + react-hook-form for forms.
 
 **Sibling repo:** `../Christophers-Next-MUI-Template` is the MUI variant. The two are kept in feature parity except for styling — when making structural changes here (auth, middleware, tooling, tests, scripts, configs, schemas), consider whether the same change applies there.
@@ -13,9 +15,9 @@ A public Next.js 16 starter template with TypeScript, Tailwind CSS 4, Prisma + P
 - NextAuth.js 4 (Credentials provider, bcryptjs)
 - Zod 4 + react-hook-form 7 (form validation, shared client/server schemas)
 - Jest 30 + React Testing Library
-- Playwright 1.59 (E2E, dotenv-loaded `.env.test`)
-- ESLint 9 (flat config, `eslint.config.mjs`)
-- Yarn 1.x, Node 24 LTS (pinned in `.nvmrc`)
+- Playwright 1.65 (E2E, dotenv-loaded `.env.test`)
+- ESLint 10 (flat config, `eslint.config.mjs`)
+- Yarn 1.x, Node 26 LTS (pinned in `.nvmrc`)
 
 ## Project Layout
 
